@@ -14,9 +14,19 @@ public class Warrior extends GameCharacter {
         this.shield = 10;
     }
 
-    public int damageShield(int amount) {
-        amount -= shield;
-        System.out.println(className + " took " + amount + " of damage and has " + shield + " shield left");
-        return amount;
+    public void damageShield(int amount) {
+
+        int damage = amount - shield;
+
+        // Skadan kan inte bli mindre än 0
+        if (damage < 0) {
+            damage = 0;
+        }
+
+        // Minskar Warrior's health
+        damage(damage);
+
+        System.out.println(
+                className + " took " + damage + " damage after shield.");
     }
 }
