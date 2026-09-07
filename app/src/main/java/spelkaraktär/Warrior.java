@@ -26,7 +26,6 @@ public class Warrior extends GameCharacter {
         // Minskar Warrior's health
         damage(damage);
 
-        System.out.println(
-                className + " took " + damage + " damage after shield.");
+        System.out.println(className + " took " + damage + " damage after shield.");
     }
 }
