@@ -11,6 +11,9 @@ public class Main {
         System.out.println("\n--- Mage ---");
         mage.printStatus();
 
+        System.out.println("\n--- Battle ---");
+        mage.throwSpell(warrior);
+
     }
 
 }
