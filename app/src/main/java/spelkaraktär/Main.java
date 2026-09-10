@@ -5,6 +5,7 @@ public class Main {
         Warrior warrior = new Warrior("Conan");
         Mage mage = new Mage("Droggam");
 
+        System.out.println();
         System.out.println("--- Warrior ---");
         warrior.printStatus();
 
@@ -13,7 +14,13 @@ public class Main {
 
         System.out.println("\n--- Battle ---");
         mage.throwSpell(warrior);
+        warrior.swingsword(mage);
 
+        System.out.println();
+        System.out.println("--- Warrior ---");
+        warrior.printStatus();
+
+        System.out.println("\n--- Mage ---");
+        mage.printStatus();
     }
-
 }

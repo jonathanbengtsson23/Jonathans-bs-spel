@@ -8,14 +8,14 @@ public class Mage extends GameCharacter {
         super(defaultName);
         this.className = "Mage";
         this.health = 100;
-        this.mana = 60;
+        this.mana = 100;
     }
 
     public void throwSpell(GameCharacter target) {
         if (mana >= 20) {
             mana -= 20;
+            System.out.println(name + " threw a spell at " + target.name + " and now has " + mana + " mana left");
             target.damage(25); // använder den befintliga damage-metoden i GameCharacter
-            System.out.println(name + " threw a spell and now has " + mana + " mana left");
         } else {
             System.out.println("Not enough mana!");
         }

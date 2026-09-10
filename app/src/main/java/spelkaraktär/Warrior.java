@@ -14,18 +14,22 @@ public class Warrior extends GameCharacter {
         this.shield = 10;
     }
 
-    public void damageShield(int amount) {
+    public void swingsword(GameCharacter target) {
+        System.out.println(name + " swung their sword at " + target.name);
+        target.damage(20); // använder den befintliga damage-metoden i GameCharacter
 
-        int damage = amount - shield;
+    }
 
-        // Skadan kan inte bli mindre än 0
-        if (damage < 0) {
-            damage = 0;
+    @Override
+    public void damage(int amount) {
+        int actualDamage = amount - shield;
+        if (actualDamage < 0) {
+            actualDamage = 0;
         }
-
-        // Minskar Warrior's health
-        damage(damage);
-
-        System.out.println(className + " took " + damage + " damage after shield.");
+        super.damage(actualDamage); // kallar på förälderns metod med minskad skada
+        System.out.println("The shield absorbed " + (amount - actualDamage) + " damage");
+        if (amount > shield) {
+            shield -= 2; // minskar sköldens styrka med 2 varje gång skölden tar skada
+        }
     }
 }
