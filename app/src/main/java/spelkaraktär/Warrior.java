@@ -6,6 +6,7 @@ package spelkaraktär;
 public class Warrior extends GameCharacter {
     private String className;
     public int shield;
+    public int strenght
 
     public Warrior(String defaultName) {
         super(defaultName);
