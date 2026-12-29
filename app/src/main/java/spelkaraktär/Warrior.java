@@ -6,18 +6,20 @@ package spelkaraktär;
 public class Warrior extends GameCharacter {
     private String className;
     public int shield;
-    public int strenght
+    public int strenght;
 
     public Warrior(String defaultName) {
         super(defaultName);
         this.className = "Warrior";
         this.health = 120;
         this.shield = 10;
+        this.strenght = 15;
     }
 
     public void swingsword(GameCharacter target) {
+        int damage = strenght + 10;
         System.out.println(name + " swung their sword at " + target.name);
-        target.damage(20); // använder den befintliga damage-metoden i GameCharacter
+        target.damage(damage); // använder den befintliga damage-metoden i GameCharacter
 
     }
 

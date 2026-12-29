@@ -31,8 +31,6 @@ public abstract class GameCharacter {
         System.out.println("His level is now " + level);
     }
 
-    abstract public void doDamage(GameCharacter target, int amount);
-
     public void printStatus() {
         System.out.println("Name: " + name);
         System.out.println("Health: " + health);
